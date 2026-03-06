@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# FAAM state
+.faam_state.json
+
+# Output (generated files)
+output/by-source/
+output/by-date/
+output/by-topic/
+output/.store/
+
+# Inbox data (user's private exports)
+inbox/chatgpt/
+inbox/claude/
+inbox/claude-code/
+inbox/gemini/
+inbox/perplexity/
